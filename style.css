@@ -1,0 +1,65 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container { width: 100%; max-width: 420px; padding: 20px; }
+
+h1 { text-align: center; color: #fff; margin-bottom: 20px; }
+
+.converter-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.input-group { display: flex; flex-direction: column; margin-bottom: 16px; flex: 1; }
+
+.input-group label { font-size: 13px; color: #555; margin-bottom: 6px; }
+
+input, select {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.currency-row { display: flex; align-items: center; gap: 10px; }
+
+#swap-btn {
+  margin-top: 18px;
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#convert-btn {
+  width: 100%;
+  padding: 12px;
+  background: #764ba2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+#convert-btn:hover { background: #5f3d85; }
+
+.result { text-align: center; font-size: 22px; font-weight: 600; margin-top: 18px; color: #333; }
+
+.rate-info { text-align: center; font-size: 13px; color: #777; margin-top: 6px; }
+
+.error-msg { text-align: center; font-size: 13px; color: #d9534f; margin-top: 6px; }
